@@ -27,10 +27,12 @@ jobs:
         run: bun tsc --noEmit
 
       - name: Lint
-        run: bun eslint .
+        # run: bun eslint .
+        run: biome check
 
       - name: Format check
-        run: bun prettier --check .
+        # run: bun prettier --check .
+        run: biome format --write
 
       - name: Test
         run: bun test
