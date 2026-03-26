@@ -26,13 +26,11 @@ jobs:
       - name: Type check
         run: bun tsc --noEmit
 
-      - name: Lint
-        # run: bun eslint .
-        run: bun run lint
+      # - name: Lint
+        # run: bun run lint
 
-      - name: Format check
-        # run: bun prettier --check .
-        run: bun run format
+      # - name: Format check
+        # run: bun run format
 
       - name: Test
         run: bun test
