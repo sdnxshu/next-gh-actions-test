@@ -28,11 +28,11 @@ jobs:
 
       - name: Lint
         # run: bun eslint .
-        run: biome check
+        run: bun run lint
 
       - name: Format check
         # run: bun prettier --check .
-        run: biome format --write
+        run: bun run format
 
       - name: Test
         run: bun test
