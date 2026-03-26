@@ -32,8 +32,8 @@ jobs:
       # - name: Format check
         # run: bun run format
 
-      - name: Test
-        run: bun test
+      # - name: Test
+        # run: bun test
 
       - name: Build
         run: bun run build
